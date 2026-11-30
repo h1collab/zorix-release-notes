@@ -1,5 +1,12 @@
 window.ZORIX_RELEASES = [
   {
+    "title": "Backrooms game trailer coming soon",
+    "date": "2026-11-30",
+    "content": "Zorix is preparing the first trailer for a new Backrooms game. The trailer will be revealed soon, with more information about the project to follow.",
+    "category": "Products",
+    "status": "Coming Soon"
+  },
+  {
     "title": "Zorix prepares NexHate 1 for release",
     "date": "2026-08-31",
     "content": "Zorix is preparing NexHate 1, the first named generation of its translation AI model family, for release. The current xhigh preview focuses on preserving meaning, tone, and context rather than translating words alone.",

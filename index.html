@@ -425,6 +425,62 @@
 }
 
 
+
+/* =========================================================
+   BACKROOMS_GAME_ANNOUNCEMENT_V1
+   ========================================================= */
+
+.backrooms-announce{
+  display:block;
+  border-bottom:1px solid #252525;
+  background:#080808;
+  color:#fff;
+}
+
+.backrooms-announce-inner{
+  max-width:1512px;
+  min-height:54px;
+  margin:auto;
+  padding:0 var(--gutter);
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.backrooms-announce-label{
+  flex:0 0 auto;
+  color:#8f8f8b;
+  font-size:10px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+
+.backrooms-announce-name{
+  font-size:13px;
+  font-weight:650;
+}
+
+.backrooms-announce-copy{
+  min-width:0;
+  color:#c2c2bd;
+  font-size:12px;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.backrooms-announce-arrow{
+  margin-left:auto;
+  color:#999;
+  font-size:14px;
+}
+
+@media(max-width:620px){
+  .backrooms-announce-label{display:none}
+  .backrooms-announce-inner{gap:9px}
+  .backrooms-announce-copy{font-size:11px}
+}
+
 </style>
 <link rel="stylesheet" href="/assets/css/research-shell.css?v=3526d0a86674">
 </head>
@@ -442,6 +498,20 @@
 </nav>
   </header>
 
+
+  <!-- BACKROOMS_GAME_ANNOUNCEMENT_V1 -->
+  <a
+    class="backrooms-announce"
+    href="#notes"
+    aria-label="Backrooms game trailer coming soon"
+  >
+    <div class="backrooms-announce-inner">
+      <span class="backrooms-announce-label">Upcoming game</span>
+      <span class="backrooms-announce-name">Backrooms</span>
+      <span class="backrooms-announce-copy">First trailer coming soon</span>
+      <span class="backrooms-announce-arrow">↗</span>
+    </div>
+  </a>
 
   <a
     class="wolf-launch-strip"
