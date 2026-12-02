@@ -1,5 +1,13 @@
 window.ZORIX_RELEASES = [
   {
+    "title": "Backrooms: Exit Protocol is now available on Google Play",
+    "date": "2026-12-02",
+    "content": "The new Zorix Games Backrooms title is now released and available through its official Google Play listing.",
+    "category": "Products",
+    "status": "Released",
+    "note": "<a class=\"inline-link\" href=\"https://play.google.com/store/apps/details?id=com.zorixgames.backrooms.exitprotocol\" target=\"_blank\" rel=\"noopener\">Open on Google Play →</a>"
+  },
+  {
     "title": "Backrooms game trailer coming soon",
     "date": "2026-11-30",
     "content": "Zorix is preparing the first trailer for a new Backrooms game. The trailer will be revealed soon, with more information about the project to follow.",
